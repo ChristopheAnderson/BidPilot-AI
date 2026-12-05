@@ -1,0 +1,16 @@
+APPEL D'OFFRES (RFP) — LOGIGROUP INTERNATIONAL
+Projet : Pilotage Financier EPM & Assistant IA Générative pour les Dirigeants
+Périmètre géographique : 8 filiales (Europe & Afrique de l'Ouest)
+
+1. CONTEXTE ET PROBLÉMATIQUE
+La Direction Financière de LogiGroup consolide ses budgets, prévisions de trésorerie et comptes de résultat analytiques dans plus de 120 classeurs Excel mensuels. Le processus de clôture et de re-prévision (forecast) prend 12 jours ouvrés chaque mois et comporte un risque élevé d'erreurs manuelles. Les membres du COMEX souhaitent également pouvoir interroger leurs indicateurs financiers en langage naturel.
+
+2. OBJECTIFS MÉTIER
+- Déployer une plateforme EPM moderne (IBM Planning Analytics / Cognos envisagé) pour automatiser l'élaboration budgétaire, le suivi Budget vs Réel et les simulations de scénarios.
+- Connecter les ERP comptables des 8 filiales via une couche d'intégration fiable.
+- Déployer un Copilot IA Générative sécurisé (Text-to-SQL / RAG) permettant aux dirigeants d'analyser les écarts financiers instantanément.
+
+3. CONTRAINTES & EXIGENCES
+- Haute confidentialité des données financières (environnement IA privé, aucune fuite de données).
+- Auditabilité complète des hypothèses budgétaires.
+- Déploiement progressif sur 16 semaines avant le prochain cycle budgétaire annuel.

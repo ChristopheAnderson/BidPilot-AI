@@ -1,0 +1,17 @@
+APPEL D'OFFRES (RFP) — EUROAFRI DISTRIBUTION GROUP
+Projet : Modernisation Data Warehouse Cloud, BI & Prévision des Ventes (ML)
+Périmètre géographique : France, Maroc, Côte d'Ivoire, Bénin (18 entrepôts, 65 magasins)
+
+1. CONTEXTE ET PROBLÉMATIQUE
+EuroAfri Distribution exploite des serveurs SQL vieillissants sur site (on-premise). Les temps de chargement des rapports dépassent 6 heures, les ruptures de stock coûtent environ 4 % du chiffre d'affaires annuel, et les filiales utilisent des définitions différentes pour les KPIs de marge.
+
+2. OBJECTIFS MÉTIER
+- Migrer les flux ERP, WMS et caisse vers un Data Warehouse Cloud moderne (GCP BigQuery recommandé).
+- Industrialiser des pipelines ELT fiables et monitorés.
+- Déployer un cockpit BI unifié pour la Direction Commerciale et les Directeurs Pays.
+- Développer un modèle de Machine Learning pour la prévision des ventes et l'optimisation des stocks à 3 mois.
+
+3. CONTRAINTES & EXIGENCES
+- Maîtrise stricte des coûts Cloud (FinOps, partitionnement, clustering).
+- Architecture évolutive capable d'absorber 50 millions de lignes de transactions par an.
+- Transfert de compétences vers l'équipe Data interne (3 personnes).

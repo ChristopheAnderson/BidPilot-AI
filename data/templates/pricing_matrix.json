@@ -1,0 +1,45 @@
+{
+  "roles": {
+    "Architecte Data & Cloud": 850,
+    "Consultant MDM / Gouvernance": 720,
+    "Data Engineer (ETL / Cloud)": 650,
+    "Consultant BI / EPM": 700,
+    "Data Scientist / Ingénieur IA": 760,
+    "Chef de Projet / Avant-Vente": 750
+  },
+  "effort_modules_jh": {
+    "cadrage": {
+      "Architecte Data & Cloud": 6,
+      "Chef de Projet / Avant-Vente": 6
+    },
+    "mdm": {
+      "Architecte Data & Cloud": 6,
+      "Consultant MDM / Gouvernance": 24,
+      "Data Engineer (ETL / Cloud)": 12
+    },
+    "dwh_cloud": {
+      "Architecte Data & Cloud": 6,
+      "Data Engineer (ETL / Cloud)": 24
+    },
+    "bi": {
+      "Consultant BI / EPM": 18,
+      "Data Engineer (ETL / Cloud)": 6
+    },
+    "epm": {
+      "Consultant BI / EPM": 26,
+      "Architecte Data & Cloud": 4
+    },
+    "ml": {
+      "Data Scientist / Ingénieur IA": 18,
+      "Data Engineer (ETL / Cloud)": 4
+    },
+    "genai": {
+      "Data Scientist / Ingénieur IA": 14,
+      "Architecte Data & Cloud": 4
+    },
+    "change_mco": {
+      "Chef de Projet / Avant-Vente": 8,
+      "Consultant BI / EPM": 4
+    }
+  }
+}

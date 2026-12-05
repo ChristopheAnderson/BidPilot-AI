@@ -1,0 +1,18 @@
+APPEL D'OFFRES (RFP) — BANQUE ATLANTIQUE MULTI-PAYS
+Projet : Référentiel Client Unique (MDM), Gouvernance & Conformité KYC
+Périmètre géographique : Bénin, Côte d'Ivoire, Sénégal, Togo (4 filiales)
+
+1. CONTEXTE ET PROBLÉMATIQUE
+La Banque Atlantique gère aujourd'hui 450 000 clients répartis dans 4 Core Banking Systems et un CRM commercial. L'absence de référentiel unique génère environ 21 % de doublons clients, des incohérences d'adresses et de pièces d'identité, ainsi que des lenteurs lors des audits réglementaires KYC / BCEAO.
+
+2. OBJECTIFS MÉTIER
+- Construire un Référentiel Client Unique (Golden Record) gouverné et auditable.
+- Automatiser l'intégration et la qualité des données entre les 4 filiales (ETL / orchestration).
+- Mettre en place des tableaux de bord BI de suivi de la qualité des données et du risque client.
+- Préparer une couche analytique Cloud sécurisée (Google Cloud Platform privilégié, alternative AWS étudiée).
+
+3. CONTRAINTES & EXIGENCES
+- Traçabilité complète des fusions et gouvernance des données (RGPD / conformité bancaire).
+- Chiffrement des données sensibles, gestion fine des droits d'accès (IAM).
+- Délai souhaité : premier lot opérationnel en 4 mois.
+- Accompagnement au changement et formation des équipes Data Stewards.
