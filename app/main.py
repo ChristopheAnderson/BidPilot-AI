@@ -22,6 +22,7 @@ if str(BASE_DIR) not in sys.path:
 from src.analyzer.rfp_analyzer import analyze_rfp, extract_text_from_upload
 from src.estimator.bid_estimator import estimate_bid, recommend_architecture
 from src.exporter.proposal_exporter import build_proposal_html, build_proposal_markdown
+from src.ai.llm_advisor import generate_presales_coaching
 
 RFP_DIR = BASE_DIR / "data" / "rfp_samples"
 
@@ -136,6 +137,14 @@ with t1:
 
     with st.expander("Consulter le texte intégral du Cahier des Charges (RFP)"):
         st.text(rfp_text)
+
+    st.divider()
+    st.markdown("#### Coaching Stratégique & Pitch de Soutenance IA (Multi-LLM)")
+    if st.button("Générer le Pitch Exécutif, Arguments & Objections Client (IA)", type="primary"):
+        with st.spinner("Analyse stratégique par le moteur Multi-LLM (Groq / NVIDIA / OpenRouter)..."):
+            coaching_md, engine_used = generate_presales_coaching(rfp_text, analysis, arch_rows, bid, chosen_cloud)
+        st.success(f"Analyse générée via **{engine_used}**")
+        st.markdown(coaching_md)
 
 with t2:
     st.subheader("Architecture Cible Recommandée (Partenaires Semarchy • GCP • AWS • IBM)")
