@@ -28,7 +28,6 @@ RFP_DIR = BASE_DIR / "data" / "rfp_samples"
 
 st.set_page_config(
     page_title="BidPilot AI | Assistant Avant-Vente Data & IA",
-    page_icon="💼",
     layout="wide",
 )
 
