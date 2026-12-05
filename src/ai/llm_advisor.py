@@ -20,6 +20,13 @@ BASE_DIR = Path(__file__).resolve().parents[2]
 
 def _load_env_file() -> dict[str, str]:
     env_vals = dict(os.environ)
+    try:
+        import streamlit as st
+        for k, v in st.secrets.items():
+            if isinstance(v, str):
+                env_vals.setdefault(str(k), v)
+    except Exception:
+        pass
     env_path = BASE_DIR / ".env"
     if env_path.exists():
         for raw in env_path.read_text(encoding="utf-8").splitlines():
